@@ -7,7 +7,15 @@
 body{
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
-    background: #dcdee2;
+    background: #f5f5f5;
+}
+
+body.modo-oscuro{
+    background: #121212;
+    color: #e0e0e0;
+}
+body.modo-oscuro header{
+    background: #1f1f1f;
 }
 /*selector de TIPO aplicar estilo al encabezado*/
 header{
@@ -16,7 +24,7 @@ header{
     padding: 20px;
     text-align: center;
 }
- 
+
 /*selector descendiente*/
 nav ul{
     list-style: none;
@@ -27,13 +35,13 @@ nav ul li{
     margin: 0 20px;
 }
 /*selector de los enlaces (a) dentro del nav */
- 
+
 nav ul li a{
     color: #fff;
     text-decoration: none;
     font-weight: bold;
 }
- 
+
 /*selector de CLASE selecciona cualquier elemento que tenga class="proyecto-card"*/
 .proyecto-card{
     border: 1px solid #ddd;
@@ -53,9 +61,9 @@ nav ul li a{
     padding: 20px;
     background: #e0f7fa;
 }
- 
+
 /*MEDIA QUERYS*/
- 
+
 @media screen and (max-width: 600px) {
     nav ul li{
         display: block;
@@ -65,7 +73,7 @@ nav ul li a{
         width: 100%;
     }
 }
- 
+
 @media screen and (min-width:601px) and (max-width:900px){
     #contenedor-proyectos{
         justify-content: space-around;
@@ -78,7 +86,7 @@ nav ul li a{
         font-size: 1.5em;
     }
 }
- 
+
 @media (prefers-color-scheme: dark){
     body{
         background: #121212;
@@ -96,3 +104,6 @@ nav ul li a{
         color: #90caf9;
     }
 }
+
+
+
