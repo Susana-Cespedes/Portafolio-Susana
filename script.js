@@ -41,7 +41,7 @@ function alternarTema() {
 botonTema.addEventListener('click', cuerpoPagina.alternarTema);
 
 // ejemplo: alerta al hacer clic de un proyecto 
-/*
+
 const todasLasTarjetas = document.querySelectorAll(".proyecto-card");
 
 todasLasTarjetas.forEach(tarjeta => {
@@ -49,7 +49,7 @@ todasLasTarjetas.forEach(tarjeta => {
         const nombreProyecto = tarjeta.querySelector("h3").innerText;
         alert("Haz hecho clic en el proyecto: " + nombreProyecto);
     });
-}); */
+}); 
 
 ///variables: let (que puede cambiar)  - const (es fijo que no cambia)
 const nombreDev= "Susana Cespedes"; // fijo  no cambia
@@ -199,3 +199,4 @@ contenedor.addEventListener("click", function(evento){
     }
 
 });
+
